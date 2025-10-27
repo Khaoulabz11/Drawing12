@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sell graphics</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+.upload-section form {
+    background-color: #e0e0e0;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+form label {
+    display: block;
+    margin: 0.5rem 0 0.2rem;
+    font-weight: bold;
+}
+form input, form button {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.gallery .art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.art-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.art-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.art-card img {
+    width: 100%;
+    height: auto;
+}
+
+  </style>
+</head>
+<body>
+    <header>
+        <h1>Sell graphics</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.HTML">Home</a></li>
+                    <li><a href="introduction.html">introduction</a></li>
+                    <li><a href="basics.html">Basics</a></li>
+                    <li><a href="lessons.html">Lessons</a></li>
+                    <li><a href="Tools.html">Tools</a></li>
+                    <li><a href="character Drawing.html">Draw.characters</a></li>
+                    <li><a href="Landscape Drawing.html">Landscap</a></li>
+                    <li><a href="sell graphics.html">Sell.graphics</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <section class="upload-section">
+            <h2>:Add your drawing for sale</h2>
+            <form>
+                <label for="art-title">:Drawing title</label>
+                <input type="text" id="art-title" placeholder="write the title of the drawing">
+                
+                <label for="art-price">:The price</label>
+                <input type="number" id="art-price" placeholder="write the price">
+                
+                <label for="art-file">:upload the drawing</label>
+                <input type="file" id="art-file" accept="image/*">
+                
+            </form>
+        </section>
+        
+        <section class="gallery">
+            <h2>:Grapics gallery</h2>
+            <div class="art-grid">
+                <div class="art-card">
+                    <img src="WhatsApp Image 2025-01-03 at 21.47.52.jpeg" alt="Drawing">
+                    <div class="art-details">
+                        <p>30$:The price</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
